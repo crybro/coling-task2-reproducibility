@@ -20,8 +20,11 @@ that need them.
   Every prompt is exactly one template with the official passage text
   substituted into the `{text}` slot. No other material is added.
 - Recorded run metadata (`logs/stage1/model.json`): model `gpt-6.3-astra`,
-  effort `low`, temperature 0, top_p 1. The configuration also records
-  per-language prompt-length caps and retry triggers
+  effort `low`, temperature 0, top_p 1. The configuration is shared with a
+  parallel baseline run, whose models it also lists; the driver does not
+  inspect baseline predictions, and the recorded submission run used only
+  the model pinned in `logs/stage1/model.json`. The configuration also
+  records per-language prompt-length caps and retry triggers
   (`truncated`, `empty_content`, `unparsed`, `reasoning_collapse`).
 - Review pass: when the first judgment is 0 for a language that has a review
   template (`review_if = 0`), a second independent review call is issued, and
