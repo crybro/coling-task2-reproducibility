@@ -1,0 +1,12 @@
+/work/
+/.venv/
+*.pyc
+__pycache__/
+*.env
+.private/
+2_test.json
+2_train.json
+inference.reconstructed.jsonl
+*.pem
+*.key
+*.log

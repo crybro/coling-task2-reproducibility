@@ -1,0 +1,92 @@
+{
+  "kind": "partial_reconstruction_only",
+  "original_api_logs_complete": false,
+  "generated_utc": "2026-12-25T02:55:17.198388+00:00",
+  "record_order": "Original responses.jsonl line order, not request start order. 1-based line numbers.",
+  "provenance": {
+    "saved_result": "All fields of the original saved application result. utc is its record time.",
+    "reconstructed_user_text": "Frozen language template and official passage, verified against prompt_sha256.",
+    "developer_instructions_from_driver": "Read from the local script, outside the verified user-text digest.",
+    "final_label_from_prediction_file": "Final local prediction, added for lookup, not part of model input.",
+    "attempt": "Original driver value only. Restarts can omit earlier incomplete requests."
+  },
+  "unavailable": [
+    "complete original requests and API responses",
+    "exact send times and global dispatch order",
+    "unfinished requests or unsaved retries",
+    "any unrecorded events or summaries"
+  ],
+  "recorded_model_metadata": {
+    "model": "gpt-6.3-astra",
+    "provider": "oahttp",
+    "effort": "low",
+    "auth": "chatgpt",
+    "test": "45d9d3d405680b63881de039e69f568f1f0035aa04a0d2f85699f5fecb4c6d4e",
+    "config": "ad4b3854f5df36e4ab9d1daf88c0b1ff0e078e5047b7196ac706358d030b5dc4"
+  },
+  "saved_replies": 9430,
+  "distinct_saved_sessions": 9430,
+  "verified_user_texts": 9430,
+  "first": 7031,
+  "review": 2399,
+  "verified_final_labels": 7031,
+  "pause_observations": {
+    "original_pause_record": {
+      "utc": "2026-12-24T19:13:43.144367+00:00",
+      "reason": "long turn"
+    },
+    "successful_records_before_pause": 5403,
+    "last_saved_line_before_pause": 5403,
+    "first_saved_line_after_pause": 5404,
+    "highest_test_position_seen_before_pause": 5404,
+    "missing_inside_that_prefix": [
+      "Arabic-1658"
+    ],
+    "first_id_saved_after_pause": "Arabic-1658",
+    "timeout_id_recorded_by_driver": null,
+    "timeout_attempts_or_other_inflight_requests": "unknown"
+  },
+  "sources": {
+    "test": {
+      "project_path": "official/2_test.json",
+      "sha256": "45d9d3d405680b63881de039e69f568f1f0035aa04a0d2f85699f5fecb4c6d4e"
+    },
+    "config": {
+      "project_path": "ours/results/prompt6_full_1000/cascade/five_language_config.json",
+      "sha256": "ad4b3854f5df36e4ab9d1daf88c0b1ff0e078e5047b7196ac706358d030b5dc4"
+    },
+    "driver": {
+      "project_path": "ours/scripts/run_codex_five_full.py",
+      "sha256": "a0ea1fcb8e07f1a715ef415bb3b2485ea5d32ed699d8c6d5743ee168e76656ca"
+    },
+    "published": {
+      "project_path": "ours/results/full_20261224/reports/2a4c945fd86e2be7/codex/prediction.json",
+      "sha256": "9a9f1f8da872c6c091f9dfa7012cf7cb436f6a745fb737a4615c1aaebc613345"
+    },
+    "verified": {
+      "project_path": "ours/results/full_20261224/codex/verified.json",
+      "sha256": "e0beb50ff9012d8d9d03a09ecb3892604efe14751ef8e77a790a41df6901a6db"
+    },
+    "model": {
+      "project_path": "ours/results/full_20261224/codex/model.json",
+      "sha256": "f900f2bf537e4c4c18eb4ea8e078f9e3e404e8eab307900920e407ec66a00bdb"
+    },
+    "pause": {
+      "project_path": "ours/results/full_20261224/codex/pause.json",
+      "sha256": "bf5c8b89738acf7b358be0a9584eb9b8ec74323570f7d426e4c638d15f59723a"
+    },
+    "predictions": {
+      "project_path": "ours/results/full_20261224/codex/predictions.json",
+      "sha256": "c03d5fa19bfb4aa248a0f38804e3ec7a7cfe81fd91065049d3c00bd7e50cded9"
+    },
+    "responses": {
+      "project_path": "ours/results/full_20261224/codex/responses.jsonl",
+      "sha256": "03290c84216d89056ddadc11d1a95ddca487ad0362119a96ceb95cc1358d2fce"
+    }
+  },
+  "files_sha256": {
+    "inference.reconstructed.jsonl": "d72c197d06bb89eba0be6e100ceb730f9ddeca2ea38dd1a25dcf1c9d68e61e70",
+    "by_id.json": "3fb77d833afef23d14d0c8c4642f4442d5189ff5a37e9c65aa5f443e06aadd4d"
+  },
+  "reconstruction_script_sha256": "ab5796d719ff916c4cc7b3bb42e747ab61f8950defad1973a5a74e288ad238b6"
+}
