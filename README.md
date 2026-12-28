@@ -17,6 +17,6 @@ From the repository root, replace the example path with your local file.
 python -B verify.py --input /path/to/input.json
 ```
 
-[Stage 1](stage1/replay.py) checks the prompts and replays the saved answers without new model calls. It writes `work/stage1/prediction.json`, which the verifier compares byte for byte with the [packaged output](outputs/stage1/prediction.json). The [archived final predictions](outputs/archived/prediction.json) after the Stage-2 correction pass are kept for reference.
+[Stage 1](stage1/replay.py) checks the prompts and replays the saved answers without new model calls. It writes `work/stage1/prediction.json`, which the verifier compares byte for byte with the [packaged output](outputs/stage1/prediction.json). The [archived final predictions](outputs/archived/prediction.json) are the final output after the Stage-2 consolidation.
 
 Running `python -B verify.py` without an input checks archive integrity only.

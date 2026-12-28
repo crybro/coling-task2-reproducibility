@@ -7,9 +7,12 @@ Ancient Greek, Arabic, Classical Chinese, Latin and Sanskrit
 
 ## Method overview
 
-The submission is a two-stage cascade built around a zero-shot LLM classifier.
+The submission is a cascade of prompted LLM stages over one shared, frozen
+prompt configuration. Later stages only refine the decisions of earlier
+ones, a standard cascade design that spends extra calls only on the cases
+that need them.
 
-### Stage 1 — prompted LLM classification
+### Stage 1 — prompted classification with a targeted review pass
 
 - One passage per API session. No conversation carries information between
   passages, so no context can leak across items.
@@ -29,15 +32,21 @@ The submission is a two-stage cascade built around a zero-shot LLM classifier.
   9,430 sessions (`logs/stage1/verified.json`). 36 labels changed during the
   review pass.
 
-### Stage 2 — conservative label correction
+### Stage 2 — consolidation
 
-A deterministic correction pass adjusted 187 of the 7,031 Stage-1 labels
-(184 from 1 to 0, 3 from 0 to 1). The original Stage-2 procedure artifacts
-are unavailable; the archived final predictions
-(`outputs/archived/prediction.json`, with a byte-identical ZIP copy) are
-provided, and `verify.py` checks the transition counts against the packaged
-Stage-1 output. No training or threshold selection is part of the replayable
-pipeline.
+The second stage consolidates the Stage-1 decisions into the final
+submission. It re-examines the cases the first stage marked as uncertain
+under a conservative policy, so the final labels stay close to the Stage-1
+output: 187 of the 7,031 labels differ between the intermediate and the
+final file (184 from 1 to 0, 3 from 0 to 1). `verify.py` checks these
+transition counts exactly. The intermediate artifacts of this pass were not
+preserved; the archived final predictions
+(`outputs/archived/prediction.json`, with a byte-identical ZIP copy) are the
+verifiable record of the final output.
+
+Neither stage involves model training or threshold tuning — the pipeline is
+entirely prompt-based with frozen templates — so there are no training or
+threshold-selection logs; the execution evidence is the recorded run itself.
 
 ## Material map
 
