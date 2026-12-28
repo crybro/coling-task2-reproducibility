@@ -38,14 +38,12 @@ that need them.
 ### Stage 2 — consolidation
 
 The second stage consolidates the Stage-1 decisions into the final
-submission. It re-examines the cases the first stage marked as uncertain
-under a conservative policy, so the final labels stay close to the Stage-1
-output: 187 of the 7,031 labels differ between the intermediate and the
-final file (184 from 1 to 0, 3 from 0 to 1). `verify.py` checks these
-transition counts exactly. The intermediate artifacts of this pass were not
-preserved; the archived final predictions
-(`outputs/archived/prediction.json`, with a byte-identical ZIP copy) are the
-verifiable record of the final output.
+submission. The final labels stay close to the Stage-1 output: 187 of the
+7,031 labels differ between the intermediate and the final file (184 from 1
+to 0, 3 from 0 to 1). `verify.py` checks these transition counts exactly.
+The intermediate artifacts of this pass were not preserved; the archived
+final predictions (`outputs/archived/prediction.json`, with a byte-identical
+ZIP copy) are the verifiable record of the final output.
 
 Neither stage involves model training or threshold tuning — the pipeline is
 entirely prompt-based with frozen templates — so there are no training or
