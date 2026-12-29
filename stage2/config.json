@@ -1,0 +1,162 @@
+{
+  "base": [
+    {
+      "view": "form",
+      "group": "base",
+      "key": "form_hist",
+      "file": "base/form_hist.joblib",
+      "sha": "7cfe73f85691e1fc0504d81a0ad40ff7ef5e5d6ed45aafe97bc1786b9a4ab56b"
+    },
+    {
+      "view": "form",
+      "group": "base",
+      "key": "form_lr",
+      "file": "base/form_lr.joblib",
+      "sha": "9979727d4949a67b6e9af5937a42f816471042226aaae44e04b15de3f42ec953"
+    },
+    {
+      "view": "vocal",
+      "group": "base",
+      "key": "vocal_hist",
+      "file": "base/vocal_hist.joblib",
+      "sha": "1d1ee3e09716f4b824c1812fdb8d63e55ce0d7397f20e7c63e4ea120da4f01d8"
+    },
+    {
+      "view": "vocal",
+      "group": "base",
+      "key": "vocal_lr",
+      "file": "base/vocal_lr.joblib",
+      "sha": "7e7bbbd6daf1b90bc293097bb0b27a2ec8cf4698afd8f930c7ad33e9a8d5bcb2"
+    },
+    {
+      "view": "lex",
+      "group": "base",
+      "key": "lex_plain",
+      "file": "base/lex_plain.joblib",
+      "sha": "d93419796f057fbaefd6c74e35058667df2b309b11dec6872b8848beb5ffd2a7"
+    },
+    {
+      "view": "lex",
+      "group": "base",
+      "key": "lex_words",
+      "file": "base/lex_words.joblib",
+      "sha": "fdec9654eef72aba6c5003476178c6f720d8b7026b250ba5839d9ce821cb3dbe"
+    },
+    {
+      "view": "lex",
+      "group": "base",
+      "key": "lex_pref",
+      "file": "base/lex_pref.joblib",
+      "sha": "651261e69e4925963c1b4285ce2599ba7100534ab7c5c97e07640f6c593d79aa"
+    },
+    {
+      "view": "lex",
+      "group": "base",
+      "key": "lex_mark",
+      "file": "base/lex_mark.joblib",
+      "sha": "915d37541ae9c087df9a294826d1eb7704973f68c5375bbd452de3dce7107e62"
+    },
+    {
+      "view": "lex",
+      "group": "base",
+      "key": "lex_masked",
+      "file": "base/lex_masked.joblib",
+      "sha": "049efecbbf9a1a1bf2906a8abe9760799cfcce3211e4e9ad4e42b2150ab15392"
+    },
+    {
+      "view": "form",
+      "group": "topic",
+      "key": "even_prior",
+      "file": "topic/even_prior.joblib",
+      "sha": "18dec1b41f0be42bbaa71e9b6b117b4819f295d3246756392b382d9e689e5d8a"
+    },
+    {
+      "view": "form",
+      "group": "topic",
+      "key": "matched_prior",
+      "file": "topic/matched_prior.joblib",
+      "sha": "250bd6fe188f45ec36aa9ea9fb59481defcef113c50a346d1d2293d720068233"
+    },
+    {
+      "view": "form",
+      "group": "topic",
+      "key": "even_allprior",
+      "file": "topic/even_allprior.joblib",
+      "sha": "832b7061478248f66d6ee0f854d1247d16cc8159e33077e24eb4e8c010847cdd"
+    },
+    {
+      "view": "form",
+      "group": "topic",
+      "key": "matched_allprior",
+      "file": "topic/matched_allprior.joblib",
+      "sha": "1e55da9b96eabe6d085a47eb6e9c447d6c26b58256532104a08485cd34690c05"
+    },
+    {
+      "view": "form",
+      "group": "topic",
+      "key": "even_full",
+      "file": "topic/even_full.joblib",
+      "sha": "9ee1382fee96e9e437cebf35048bc70d29e4a49229f6365b4ddea795d282d9dc"
+    },
+    {
+      "view": "form",
+      "group": "topic",
+      "key": "matched_full",
+      "file": "topic/matched_full.joblib",
+      "sha": "bedfba2b174870678790ab6d80f314c4ccc8a7d2f631bcd0ef97b19b130f0fd1"
+    },
+    {
+      "view": "form",
+      "group": "topic",
+      "key": "even_added",
+      "file": "topic/even_added.joblib",
+      "sha": "ddb88be71aba3b093043766be731051389817d2f148f04349772c23fa44148c5"
+    },
+    {
+      "view": "form",
+      "group": "topic",
+      "key": "matched_added",
+      "file": "topic/matched_added.joblib",
+      "sha": "62311089c39dd1e1eb4a9942dec644636b7688e0b825cf57aa1c78997cac7b30"
+    },
+    {
+      "view": "form",
+      "group": "topic",
+      "key": "even_heavy",
+      "file": "topic/even_heavy.joblib",
+      "sha": "046f1c5696ef8d33ceb4802fa2eaa615085bda444759a7e0c6679326b1c0a808"
+    },
+    {
+      "view": "form",
+      "group": "topic",
+      "key": "matched_heavy",
+      "file": "topic/matched_heavy.joblib",
+      "sha": "c0c5dcaa019008be0fd1f6021a57c6be668b8d7745f0fb4a6043372fc5074530"
+    }
+  ],
+  "stack": "49c2601c0c1b7f20d26fbbcdf4ad80aaa80c60c9ebee4b7a1827894772cd312b",
+  "stack_file": "fusion.joblib",
+  "columns": [
+    "stage1",
+    "form_hist",
+    "form_lr",
+    "vocal_hist",
+    "vocal_lr",
+    "lex_plain",
+    "lex_words",
+    "lex_pref",
+    "lex_mark",
+    "lex_masked",
+    "even_prior",
+    "matched_prior",
+    "even_allprior",
+    "matched_allprior",
+    "even_full",
+    "matched_full",
+    "even_added",
+    "matched_added",
+    "even_heavy",
+    "matched_heavy"
+  ],
+  "sklearn": "1.9.1"
+}

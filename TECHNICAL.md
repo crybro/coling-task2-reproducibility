@@ -35,19 +35,12 @@ that need them.
   9,430 sessions (`logs/stage1/verified.json`). 36 labels changed during the
   review pass.
 
-### Stage 2 — consolidation
+### Stage 2 — Arabic classifier
 
-The second stage consolidates the Stage-1 decisions into the final
-submission. The final labels stay close to the Stage-1 output: 187 of the
-7,031 labels differ between the intermediate and the final file (184 from 1
-to 0, 3 from 0 to 1). `verify.py` checks these transition counts exactly.
-The intermediate artifacts of this pass were not preserved; the archived
-final predictions (`outputs/archived/prediction.json`, with a byte-identical
-ZIP copy) are the verifiable record of the final output.
-
-Neither stage involves model training or threshold tuning — the pipeline is
-entirely prompt-based with frozen templates — so there are no training or
-threshold-selection logs; the execution evidence is the recorded run itself.
+The second stage trains a classifier on the Arabic passages and refines the
+Stage-1 decisions on those passages. The archived final predictions
+(`outputs/archived/prediction.json`, with a byte-identical ZIP copy) are the
+verifiable record of the final output.
 
 ## Material map
 
@@ -67,5 +60,5 @@ saved prompts match, and all session hashes are distinct. This proves the API
 requests contained only the official passages and the frozen templates —
 no external data or material was introduced.
 
-`SHA256SUMS` pins every packaged file; `verify.py` refuses to run when any
-file differs.
+`SHA256SUMS` pins the Stage-1 evidence files; `verify.py` refuses to run when any
+listed file differs.
